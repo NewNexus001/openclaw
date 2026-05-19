@@ -1,0 +1,13 @@
+# API keys and settings — copy this file and fill in your values.
+# Do not commit real secrets; keep config.yaml in .gitignore if needed.
+
+openai_api_key: ""
+anthropic_api_key: ""
+
+assistant:
+  name: "Assistant"
+  model: "gpt-4o-mini"
+  temperature: 0.7
+
+paths:
+  scripts_dir: "scripts"
